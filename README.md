@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/piyush30073/DSA/tree/master/0316-remove-duplicate-letters) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/piyush30073/DSA/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/piyush30073/DSA/tree/main/0041-first-missing-positive/) | Hard |
 | [0139-word-break](https://github.com/piyush30073/DSA/tree/master/0139-word-break) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/piyush30073/DSA/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/piyush30073/DSA/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0139-word-break](https://github.com/piyush30073/DSA/tree/master/0139-word-break) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/piyush30073/DSA/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/piyush30073/DSA/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
